@@ -1,2 +1,2 @@
 # Portofolio-Data-Analytics
-Excel, Python, SQL, dan Power BI untuk studi kasus bisnis dan manajemen aset.
+Excel, Python, SQL, dan Power BI untuk mengolah, menganalisa, memvisualisasikan, report dan pengambilan keputusan dari suatu data
